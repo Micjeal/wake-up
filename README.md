@@ -90,17 +90,16 @@ corrupt APKs.
 | **Add Laptop** | Two ways in: **Auto-detect on network** (scans the subnet for `wol_agent.py` running on a laptop and prefills everything — see below) or manual entry. Mode picker chooses LAN / Tailscale / Relay. |
 | **Guide** | The full HP + Windows 11 setup checklist, in-app, no README needed on the laptop. |
 
-![Wake screen](docs/screenshots/wake.jpeg)
-*Wake tab — one tap sends the magic packet; the log shows exactly what was sent.*
+<p>
+  <img src="docs/screenshots/wake.jpeg" width="220" alt="Wake screen">&nbsp;
+  <img src="docs/screenshots/laptops.jpeg" width="220" alt="Laptops screen">&nbsp;
+  <img src="docs/screenshots/add.jpeg" width="220" alt="Add laptop screen">&nbsp;
+  <img src="docs/screenshots/guide.jpeg" width="220" alt="Guide screen">
+</p>
 
-![Laptops screen](docs/screenshots/laptops.jpeg)
-*Laptops tab — every saved device with its MAC, IP and wake mode.*
-
-![Add laptop screen](docs/screenshots/add.jpeg)
-*Add Laptop — auto-detect finds agents on the LAN; manual fields below as fallback.*
-
-![Guide screen](docs/screenshots/guide.jpeg)
-*Guide tab — BIOS, Device Manager, Fast Startup and MAC/IP steps, in-app.*
+*Left to right: **Wake** (one tap sends the magic packet, log shows what was
+sent) · **Laptops** (saved devices with MAC/IP/mode) · **Add Laptop**
+(auto-detect + manual) · **Guide** (BIOS/Windows steps in-app).*
 
 #### Auto-detect (zero-typing setup)
 
