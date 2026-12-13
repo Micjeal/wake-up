@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+body{width:390px;height:844px;background:#0A0B0D;overflow:hidden;position:relative}
+.appbar{position:absolute;top:0;left:0;right:0;height:64px;display:flex;align-items:center;padding:0 8px}
+.appbar .back{width:40px;height:40px;display:flex;align-items:center;justify-content:center;color:#F2F0EA;font-size:22px}
+.appbar h2{font-size:18px;color:#F2F0EA;font-weight:600}
+.field{position:absolute;left:20px;right:20px}
+.lbl{color:#8B9098;font-size:12px;margin-bottom:6px;display:block}
+.input{background:#14171B;border:1px solid #262B31;border-radius:14px;padding:14px 16px;color:#F2F0EA;font-size:14px}
+.f1{top:80px;height:76px}.f2{top:172px;height:76px}.f3{top:264px;height:110px}
+select{appearance:none}
+.dd{position:absolute;left:20px;right:20px;top:264px;background:#14171B;border:1px solid #FF6A3D;border-radius:14px;padding:14px 16px;color:#F2F0EA;font-size:14px}
+.f4{top:390px;height:76px}.f5{top:482px;height:76px}
+.auto{position:absolute;left:20px;right:20px;top:580px;background:#FF6A3D;color:#fff;border:none;border-radius:14px;padding:16px;font-size:14px;font-weight:700;text-align:center}
+.manual{position:absolute;left:20px;top:626px;color:#8B9098;font-size:12px}
+.save{position:absolute;left:20px;right:20px;top:690px;background:#F2F0EA;color:#0A0B0D;border:none;border-radius:14px;padding:16px;font-size:15px;font-weight:700;text-align:center}
+.scan{position:absolute;left:20px;right:20px;top:560px;display:flex;gap:8px}
+.scanbtn{flex:1;background:#14171B;border:1px solid #262B31;color:#F2F0EA;border-radius:14px;padding:12px;font-size:13px;text-align:center}
+</style></head><body>
+<div class="appbar"><div class="back">&#8592;</div><h2>Add Laptop</h2></div>
+<div class="field f1"><span class="lbl">Name</span><div class="input">My HP Laptop</div></div>
+<div class="field f2"><span class="lbl">MAC Address</span><div class="input">60:F2:62:68:47:82</div></div>
+<div class="field f3"><span class="lbl">Wake mode</span><div class="dd">Same WiFi (LAN) &#9662;</div></div>
+<div class="field f4"><span class="lbl">Laptop IP address</span><div class="input">10.188.171.229</div></div>
+<div class="field f5"><span class="lbl">UDP port</span><div class="input">9</div></div>
+<div class="auto">Auto-detect on network</div>
+<div class="scan"><div class="scanbtn">Scan network for devices</div></div>
+<div class="manual">or fill in manually:</div>
+<div class="save">Save Laptop</div>
+</body></html>

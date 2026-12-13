@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',system-ui,sans-serif}
+body{width:390px;height:844px;background:#0A0B0D;overflow:hidden;position:relative}
+.screen{padding:0 24px}
+.wordmark{position:absolute;top:56px;left:0;right:0;text-align:center;font-size:13px;font-weight:700;letter-spacing:6px;color:#8B9098}
+.pill{position:absolute;top:100px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;padding:8px 16px;border-radius:100px;background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.4)}
+.pill .dot{width:8px;height:8px;border-radius:50%;background:#3DDC97;box-shadow:0 0 8px #3DDC97}
+.pill span{color:#3DDC97;font-weight:700;font-size:12px;letter-spacing:1.5px}
+.name{position:absolute;top:190px;left:0;right:0;text-align:center;font-size:24px;font-weight:700;color:#F2F0EA}
+.sub{position:absolute;top:226px;left:0;right:0;text-align:center;font-size:13px;color:#8B9098}
+.sub2{position:absolute;top:246px;left:0;right:0;text-align:center;font-size:12px;color:#8B9098}
+.powerwrap{position:absolute;top:330px;left:50%;transform:translateX(-50%);width:200px;height:200px}
+.ring{position:absolute;inset:0;border:1px solid #262B31;border-radius:50%}
+.ring2{position:absolute;inset:26px;border-radius:50%;background:linear-gradient(135deg,#FF8A5C,#FF6A3D);box-shadow:0 0 60px rgba(255,106,61,.4),0 0 40px rgba(255,106,61,.35);display:flex;align-items:center;justify-content:center}
+.ring2 svg{width:64px;height:64px;fill:#fff}
+.tap{position:absolute;top:560px;left:0;right:0;text-align:center;color:#8B9098;letter-spacing:3px;font-weight:700;font-size:12px}
+.log{position:absolute;top:610px;left:24px;right:24px;background:#14171B;border:1px solid #262B31;border-radius:14px;padding:14px}
+.logt{color:#8B9098;font-size:10px;letter-spacing:2px;font-weight:700;margin-bottom:8px}
+.log div{color:#6E747D;font-size:11px;font-family:Consolas,monospace;padding:2px 0}
+.nav{position:absolute;bottom:0;left:0;right:0;height:80px;background:#14171B;display:flex;justify-content:space-around;align-items:center;border-top:1px solid #262B31}
+.nav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;color:#8B9098}
+.nav .on{color:#FF6A3D}
+.nav svg{width:22px;height:22px;fill:currentColor}
+</style></head><body>
+<div class="screen">
+  <div class="wordmark">WAKEUP</div>
+  <div class="pill"><span class="dot"></span><span>ONLINE</span></div>
+  <div class="name">MICK</div>
+  <div class="sub">60:F2:62:68:47:82 &nbsp;&middot;&nbsp; 10.188.171.229:9</div>
+  <div class="sub2">Same WiFi &middot; LAN broadcast &nbsp;&middot;&nbsp; Last wake 12/12 21:45</div>
+  <div class="powerwrap">
+    <div class="ring"></div>
+    <div class="ring2"><svg viewBox="0 0 24 24"><path d="M13 3h-2v10h2V3zm4.83 2.17l-1.42 1.42C17.99 7.86 19 9.81 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-2.19 1.01-4.14 2.58-5.42L6.17 5.17C4.23 6.82 3 9.26 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9c0-2.74-1.23-5.18-3.17-6.83z"/></svg></div>
+  </div>
+  <div class="tap">TAP TO WAKE</div>
+  <div class="log">
+    <div class="logt">ACTIVITY</div>
+    <div>[21:44:02] Waking MICK (60:F2:62:68:47:82)...</div>
+    <div>[21:44:02] Sent magic packet to 255.255.255.255:9</div>
+    <div>[21:44:02] Sent magic packet to 10.188.171.255:9</div>
+    <div>[21:44:03] Done. Laptop should boot in 5-15 seconds.</div>
+  </div>
+</div>
+<div class="nav">
+  <div class="on"><svg viewBox="0 0 24 24"><path d="M13 3h-2v10h2V3zm4.83 2.17l-1.42 1.42C17.99 7.86 19 9.81 19 12c0 3.87-3.13 7-7 7s-7-3.13-7-7c0-2.19 1.01-4.14 2.58-5.42L6.17 5.17C4.23 6.82 3 9.26 3 12c0 4.97 4.03 9 9 9s9-4.03 9-9c0-2.74-1.23-5.18-3.17-6.83z"/></svg>Wake</div>
+  <div><svg viewBox="0 0 24 24"><path d="M20 18c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>Laptops</div>
+  <div><svg viewBox="0 0 24 24"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>Guide</div>
+</div>
+</body></html>
